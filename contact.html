@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Lekhana</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">Lekhana<span class="accent">.</span></div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="resume.html">Resume</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <button class="menu-toggle">☰</button>
+  </header>
+
+  <main class="content">
+    <section class="contact-section">
+      <h1>Let’s Connect!</h1>
+      <p class="subtitle">Feel free to reach out for collaborations or just to say hi 👋</p>
+
+      <form action="https://formspree.io/f/your-form-id" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <p>📧 Email: <a href="mailto:lekhana@example.com">lekhana@gmail.com</a></p>
+        <p>🌐 LinkedIn: <a href="#">linkedin.com/in/lekhana</a></p>
+        <p>💻 GitHub: <a href="#">github.com/lekhana</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© <span id="year"></span> Lekhana</div>
+    <div class="socials"><a href="#">LinkedIn</a> · <a href="#">GitHub</a></div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
